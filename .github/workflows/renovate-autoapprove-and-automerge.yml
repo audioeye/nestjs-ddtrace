@@ -13,4 +13,4 @@ permissions:
   pull-requests: write
 jobs:
   renovate:
-    uses: audioeye/github-actions/.github/workflows/renovate-autoapprove-and-automerge.yml@03ac1536bf16b0794891b65c11583548d42a9b00 # main
+    uses: audioeye/github-actions/.github/workflows/renovate-autoapprove-and-automerge.yml@ae787c0ae8d1f2a718dec8fb1a7b2a8957b4c38e # main
