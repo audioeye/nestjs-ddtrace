@@ -10,5 +10,5 @@ on:
 permissions: {}
 jobs:
   stale:
-    uses: audioeye/github-actions/.github/workflows/stale-prs.yml@03ac1536bf16b0794891b65c11583548d42a9b00 # main
+    uses: audioeye/github-actions/.github/workflows/stale-prs.yml@68795c238fdcb2132a0528172e3f98fb489a0c9d # main
     secrets: inherit # passes RELEASE_BOT_PRIVATE_KEY to the reusable workflow

@@ -7,5 +7,5 @@ permissions:
 
 jobs:
   dependabot:
-    uses: audioeye/github-actions/.github/workflows/dependabot-autoapprove-and-automerge.yml@03ac1536bf16b0794891b65c11583548d42a9b00 # main
+    uses: audioeye/github-actions/.github/workflows/dependabot-autoapprove-and-automerge.yml@68795c238fdcb2132a0528172e3f98fb489a0c9d # main
     secrets: inherit
